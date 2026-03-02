@@ -1,0 +1,1929 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Premium Palm Trees Supply & Plantation in UAE. UAE PALM TREES Landscape & Gardening specializes in Date Palms, Washingtonia Palms, Olive Trees, Wax Palms, and high-end landscaping services.">
+    <title>UAE PALM TREES Landscape & Gardening | Premium Palm Trees in UAE</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-color: #1a3c22;
+            /* dark green */
+            --secondary-color: #2e5939;
+            /* medium green */
+            --accent-color: #cda34f;
+            /* gold */
+            --text-main: #1a1a1a;
+            --text-muted: #555555;
+            --text-light: #ffffff;
+            --bg-main: #fcf9f2;
+            /* warm off-white */
+            --bg-alt: #f1ebd9;
+            /* light warm beige */
+            --bg-dark: #1a3c22;
+            --whatsapp-color: #25D366;
+            --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            --font-main: 'Outfit', sans-serif;
+            --font-serif: 'Playfair Display', serif;
+            --font-arabic: 'Tajawal', sans-serif;
+        }
+
+        /* RTL Styles */
+        body.rtl {
+            font-family: var(--font-arabic);
+            direction: rtl;
+        }
+
+        body.rtl h1,
+        body.rtl h2,
+        body.rtl h3,
+        body.rtl h4,
+        body.rtl h5,
+        body.rtl h6,
+        body.rtl .logo,
+        body.rtl .btn {
+            font-family: var(--font-arabic);
+        }
+
+        body.rtl .navbar {
+            padding-left: 5%;
+            padding-right: 5%;
+        }
+
+        body.rtl .logo {
+            flex-direction: row;
+        }
+
+        body.rtl .nav-links a::after {
+            right: 0;
+            left: auto;
+        }
+
+        body.rtl .feature-item {
+            text-align: right;
+        }
+
+        body.rtl .contact-info,
+        body.rtl .contact-form,
+        body.rtl .footer-col {
+            text-align: right;
+        }
+
+        body.rtl .float-btn {
+            right: auto;
+            left: 30px;
+        }
+
+        body.rtl .btn-whatsapp {
+            flex-direction: row;
+        }
+
+        @media (max-width: 991px) {
+            body.rtl .nav-links {
+                left: -100%;
+                right: auto;
+            }
+
+            body.rtl .nav-links.active {
+                left: 0;
+                right: auto;
+                box-shadow: 5px 0 20px rgba(0, 0, 0, 0.1);
+            }
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: var(--font-serif);
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-main);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-color);
+            border-radius: 5px;
+        }
+
+        /* Preloader */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--bg-main);
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 0.5s ease;
+        }
+
+        .loader {
+            width: 50px;
+            height: 50px;
+            border: 3px solid rgba(26, 60, 34, 0.1);
+            border-radius: 50%;
+            border-top-color: var(--primary-color);
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            transition: var(--transition-smooth);
+            background: transparent;
+        }
+
+        .navbar.scrolled {
+            background: rgba(252, 249, 242, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 5%;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .logo {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            color: var(--text-light);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: var(--transition-smooth);
+        }
+
+        .navbar.scrolled .logo {
+            color: var(--primary-color);
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: var(--transition-smooth);
+            position: relative;
+        }
+
+        .navbar.scrolled .nav-links a {
+            color: var(--text-main);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-color);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .mobile-toggle {
+            display: none;
+            color: var(--text-light);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .navbar.scrolled .mobile-toggle {
+            color: var(--text-main);
+        }
+
+        .lang-btn {
+            background: transparent;
+            color: var(--text-light);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            font-family: var(--font-main);
+            margin-left: 15px;
+        }
+
+        body.rtl .lang-btn {
+            margin-left: 0;
+            margin-right: 15px;
+            font-family: var(--font-arabic);
+        }
+
+        .navbar.scrolled .lang-btn {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+
+        .lang-btn:hover {
+            background: var(--accent-color);
+            color: white;
+            border-color: var(--accent-color);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            border: none;
+            cursor: pointer;
+            font-family: var(--font-main);
+        }
+
+        .btn-primary {
+            background: var(--primary-color);
+            color: var(--text-light);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(26, 60, 34, 0.2);
+            background: var(--secondary-color);
+        }
+
+        .btn-whatsapp {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-whatsapp:hover {
+            background: var(--whatsapp-color);
+            color: white;
+            border-color: var(--whatsapp-color);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), url('hero_bg.png') center/cover no-repeat;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            padding: 0 5%;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin-top: 50px;
+            color: var(--text-light);
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: var(--text-light) !important;
+        }
+
+        .hero h1 span {
+            color: var(--accent-color);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            color: #f0f0f0;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+        }
+
+        /* Sections General */
+        section {
+            padding: 100px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: -10px;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: var(--accent-color);
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-top: 20px;
+        }
+
+        /* About Section */
+        .about {
+            background: var(--bg-main);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-img {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-img img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition-smooth);
+        }
+
+        .about-img:hover img {
+            transform: scale(1.05);
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: var(--text-muted);
+        }
+
+        .stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .stat-item h3 {
+            font-size: 2rem;
+            color: var(--accent-color);
+        }
+
+        .stat-item p {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        /* Products Section */
+        .products {
+            background: var(--bg-alt);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .product-card {
+            background: var(--bg-main);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: var(--transition-smooth);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border-color: var(--accent-color);
+        }
+
+        .product-img {
+            height: 350px;
+            overflow: hidden;
+            position: relative;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .product-card:hover .product-img img {
+            transform: scale(1.08);
+        }
+
+        .product-info {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .product-info h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .product-info p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .product-btn {
+            display: inline-block;
+            padding: 8px 25px;
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition-smooth);
+        }
+
+        .product-btn:hover {
+            background: var(--accent-color);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(205, 163, 79, 0.3);
+        }
+
+        /* Services Section */
+        .services {
+            background: var(--bg-main);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            border: 1px solid rgba(0, 0, 0, 0.02);
+            z-index: 1;
+        }
+
+        .service-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--primary-color);
+            transform: translateY(100%);
+            transition: var(--transition-smooth);
+            z-index: -1;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-card:hover::after {
+            transform: translateY(0);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+            transition: var(--transition-smooth);
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+            transition: var(--transition-smooth);
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover h3,
+        .service-card:hover p {
+            color: var(--text-light);
+        }
+
+        .service-card:hover .service-icon {
+            color: white;
+            transform: scale(1.1);
+        }
+
+        /* Why Choose Us */
+        .why-us {
+            background: var(--bg-alt);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            flex-shrink: 0;
+            transition: var(--transition-smooth);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .feature-item:hover .feature-icon {
+            background: var(--primary-color);
+            color: white;
+            transform: scale(1.1) rotate(10deg);
+        }
+
+        .feature-item h4 {
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .feature-item p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            background: var(--bg-main);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            aspect-ratio: 1;
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(26, 60, 34, 0.8);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay h3 {
+            color: white;
+            font-size: 1.5rem;
+            transform: translateY(20px);
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-item:hover .gallery-overlay h3 {
+            transform: translateY(0);
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: var(--bg-alt);
+        }
+
+        .testimonial-slider {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            gap: 30px;
+            padding-bottom: 20px;
+        }
+
+        .testimonial-slider::-webkit-scrollbar {
+            display: none;
+        }
+
+        .testimonial-card {
+            flex: 0 0 calc(100% - 30px);
+            scroll-snap-align: start;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            border: 1px solid rgba(0, 0, 0, 0.02);
+        }
+
+        @media(min-width: 768px) {
+            .testimonial-card {
+                flex: 0 0 calc(50% - 15px);
+            }
+        }
+
+        .stars {
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+
+        .testimonial-text {
+            font-size: 1.1rem;
+            font-style: italic;
+            margin-bottom: 20px;
+            color: var(--text-muted);
+        }
+
+        .client-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .client-name h4 {
+            color: var(--primary-color);
+        }
+
+        .client-name p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* Contact Section */
+        .contact {
+            background: var(--bg-main);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .info-card {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+        }
+
+        .info-card i {
+            font-size: 2rem;
+            color: var(--accent-color);
+        }
+
+        .info-card h4 {
+            color: var(--primary-color);
+        }
+
+        .info-card p {
+            color: var(--text-muted);
+        }
+
+        .contact-form {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px;
+            background: var(--bg-main);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            color: var(--text-main);
+            border-radius: 8px;
+            font-family: var(--font-main);
+            transition: var(--transition-smooth);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            background: white;
+            box-shadow: 0 0 0 4px rgba(26, 60, 34, 0.1);
+        }
+
+        textarea.form-control {
+            height: 150px;
+            resize: none;
+        }
+
+        .map-container {
+            margin-top: 30px;
+            height: 350px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--bg-dark);
+            padding: 80px 5% 30px;
+            color: var(--text-light);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-col h3 {
+            color: var(--accent-color);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        .footer-col p {
+            color: #d0d0d0;
+            margin-bottom: 15px;
+        }
+
+        .footer-col a {
+            color: #d0d0d0;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .footer-col a:hover {
+            color: var(--accent-color);
+            padding-left: 5px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .social-links a:hover {
+            background: var(--accent-color);
+            color: var(--bg-dark);
+            transform: translateY(-5px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #a0a0a0;
+        }
+
+        /* Floating Buttons */
+        .float-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+            text-decoration: none;
+            z-index: 100;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+            transition: var(--transition-smooth);
+            cursor: pointer;
+        }
+
+        .whatsapp-float {
+            background-color: var(--whatsapp-color);
+            animation: pulse-whatsapp 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        .scroll-top {
+            bottom: 100px;
+            background-color: var(--primary-color);
+            font-size: 20px;
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .scroll-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-5px);
+            background: var(--accent-color);
+            color: white;
+        }
+
+        @keyframes pulse-whatsapp {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+        /* Media Queries */
+        @media (max-width: 991px) {
+            .hero {
+                background-attachment: scroll;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .about,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 300px;
+                height: 100vh;
+                background: var(--bg-main);
+                box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                transition: 0.5s ease;
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .nav-links a {
+                color: var(--text-main);
+                font-size: 1.3rem;
+            }
+
+            .mobile-toggle {
+                display: block;
+                z-index: 1001;
+            }
+
+            .navbar.scrolled .mobile-toggle {
+                color: var(--text-main);
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-btns {
+                flex-direction: column;
+            }
+
+            .stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            section {
+                padding: 60px 5%;
+            }
+
+            .float-btn {
+                right: 20px;
+            }
+
+            .whatsapp-float {
+                bottom: 20px;
+            }
+
+            .scroll-top {
+                bottom: 90px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="logo">
+            <img src="logo.png" alt="UAE PALM TREES Logo"
+                style="height: 100px; width: 100px; border-radius: 50%; object-fit: cover; background: white; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active" data-tr="home">Home</a></li>
+            <li><a href="#about" data-tr="about">About</a></li>
+            <li><a href="#products" data-tr="products">Products</a></li>
+            <li><a href="#services" data-tr="services">Services</a></li>
+            <li><a href="#gallery" data-tr="gallery">Gallery</a></li>
+            <li><a href="#contact" data-tr="contact">Contact</a></li>
+            <li><button class="lang-btn" onclick="toggleLanguage()" id="langToggle">العربية</button></li>
+        </ul>
+        <div class="mobile-toggle" id="mobileToggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 data-aos="fade-up" data-aos-duration="1000" data-tr="hero_title">Premium Palm Trees Supply & Plantation
+                in <span>UAE</span></h1>
+            <p data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200" data-tr="hero_subtitle">Elevate your
+                landscape with our premium
+                selection of Date Palms, Washingtonia, Olive Trees, and Wax Palms. We deliver and plant nature's luxury
+                across the UAE.</p>
+            <div class="hero-btns" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                <a href="#contact" class="btn btn-primary" data-tr="btn_quote">Get Free Quote</a>
+                <a href="https://wa.me/971564886300" target="_blank" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp fa-lg"></i> <span data-tr="btn_whatsapp">WhatsApp Now</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-img" data-aos="fade-right">
+            <img src="file:///C:/Users/prime/.gemini/antigravity/brain/097e3c78-b62d-41aa-aba8-137beb194ae5/about_landscape_1771983258487.png"
+                alt="Landscape Architecture">
+        </div>
+        <div class="about-text" data-aos="fade-left">
+            <h2 data-tr="about_title">Crafting Luxurious Landscapes</h2>
+            <p data-tr="about_p1">UAE PALM TREES Landscape & Gardening is a premier landscaping company based in the
+                UAE.
+                We specialize in
+                the supply, delivery, and professional plantation of high-quality trees and exotic plants to transform
+                your spaces.</p>
+            <p data-tr="about_p2">With years of expertise handling large scale commercial and luxury residential
+                projects, our team ensures
+                your green spaces thrive in the local climate with our robust agricultural practices.</p>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <h3>10+</h3>
+                    <p data-tr="stat_1">Years Exp</p>
+                </div>
+                <div class="stat-item">
+                    <h3>500+</h3>
+                    <p data-tr="stat_2">Projects</p>
+                </div>
+                <div class="stat-item">
+                    <h3>10K+</h3>
+                    <p data-tr="stat_3">Trees Planted</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Our Premium Trees</h2>
+            <p>Explore our highly curated selection of majestic palms and exotic trees sourced for top-tier landscapes.
+            </p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="product-img">
+                    <img src="file:///C:/Users/prime/.gemini/antigravity/brain/097e3c78-b62d-41aa-aba8-137beb194ae5/date_palm_1771982550373.png"
+                        alt="Date Palm">
+                </div>
+                <div class="product-info">
+                    <h3>Premium Date Palms</h3>
+                    <p>Mature, fruit-bearing varieties available in extensive heights. Perfectly suited for prestigious
+                        UAE villas and boulevards.</p>
+                    <a href="#contact" class="product-btn">Inquire Now</a>
+                </div>
+            </div>
+
+            <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="product-img">
+                    <img src="file:///C:/Users/prime/.gemini/antigravity/brain/097e3c78-b62d-41aa-aba8-137beb194ae5/washingtonia_palm_1771982570834.png"
+                        alt="Washingtonia Palm">
+                </div>
+                <div class="product-info">
+                    <h3>Washingtonia Palms</h3>
+                    <p>Towering and elegant. Our robusta and filifera varieties are ideal for striking vertical
+                        landscape alignments and hotel resorts.</p>
+                    <a href="#contact" class="product-btn">Inquire Now</a>
+                </div>
+            </div>
+
+            <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="product-img">
+                    <img src="file:///C:/Users/prime/.gemini/antigravity/brain/097e3c78-b62d-41aa-aba8-137beb194ae5/olive_tree_1771982585918.png"
+                        alt="Olive Tree">
+                </div>
+                <div class="product-info">
+                    <h3>Ancient Olive Trees</h3>
+                    <p>Add distinct Mediterranean luxury with our carefully transported, aged olive trees featuring
+                        rich, textured historic trunks.</p>
+                    <a href="#contact" class="product-btn">Inquire Now</a>
+                </div>
+            </div>
+
+            <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="product-img">
+                    <img src="file:///C:/Users/prime/.gemini/antigravity/brain/097e3c78-b62d-41aa-aba8-137beb194ae5/wax_palm_1771982600064.png"
+                        alt="Wax Palm">
+                </div>
+                <div class="product-info">
+                    <h3>Wax Palms</h3>
+                    <p>A rare, exotic touch to your garden. Known for their unique trunk patterns and lush canopy,
+                        bringing exclusivity to your landscape.</p>
+                    <a href="#contact" class="product-btn">Inquire Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Our Landscaping Services</h2>
+            <p>Comprehensive solutions for breathtaking outdoor environments</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <i class="fa-solid fa-seedling service-icon"></i>
+                <h3>Agriculture & Planting</h3>
+                <p>Professional soil preparation and planting techniques ensuring long-term health of our large specimen
+                    trees in your garden.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <i class="fa-solid fa-leaf service-icon"></i>
+                <h3>Landscape Design</h3>
+                <p>End-to-end bespoke landscape architecture, integrating structural hardscape and thriving softscape
+                    elements flawlessly.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <i class="fa-solid fa-truck-moving service-icon"></i>
+                <h3>Safe Tree Relocation</h3>
+                <p>Specialized logistical solutions utilizing advanced heavy machinery to transport and transplant
+                    massive trees safely.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                <i class="fa-solid fa-hand-holding-droplet service-icon"></i>
+                <h3>Irrigation Systems</h3>
+                <p>Installation of smart, water-efficient drip and sprinkler networks, keeping your greenery vibrant
+                    with minimal waste.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Why Choose UAE PALM TREES</h2>
+            <p>The hallmark of excellence in Middle Eastern horticulture</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon"><i class="fa-solid fa-medal"></i></div>
+                <div>
+                    <h4>Premium Top-Grade Quality</h4>
+                    <p>Disease-free, deeply rooted, and aesthetically perfect specimens selected by experts.</p>
+                </div>
+            </div>
+            <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+                <div>
+                    <h4>Specialist Execution Team</h4>
+                    <p>Certified agronomists, landscape architects, and experienced machine operators.</p>
+                </div>
+            </div>
+            <div class="feature-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                <div>
+                    <h4>On-Time Delivery & Care</h4>
+                    <p>Punctual execution aligned with strict property development timelines.</p>
+                </div>
+            </div>
+            <div class="feature-item" data-aos="fade-up" data-aos-delay="400">
+                <div class="feature-icon"><i class="fa-solid fa-tags"></i></div>
+                <div>
+                    <h4>Competitive Fair Pricing</h4>
+                    <p>Direct sourcing from prominent local and international farms with no middlemen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Our Masterpieces</h2>
+            <p>A glimpse into our transformed spaces</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                <img src="file:///C:/Users/prime/.gemini/antigravity/brain/097e3c78-b62d-41aa-aba8-137beb194ae5/gallery_villa_1771983189793.png"
+                    alt="Project 1">
+                <div class="gallery-overlay">
+                    <h3>Luxury Villa</h3>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                <img src="file:///C:/Users/prime/.gemini/antigravity/brain/097e3c78-b62d-41aa-aba8-137beb194ae5/gallery_hotel_1771983206565.png"
+                    alt="Project 2">
+                <div class="gallery-overlay">
+                    <h3>Hotel Resort</h3>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                <img src="file:///C:/Users/prime/.gemini/antigravity/brain/db44e05c-3bdd-4636-95a6-37d12553f7a3/public_park_palms_1772264078779.png"
+                    alt="Project 3">
+                <div class="gallery-overlay">
+                    <h3>Public Park</h3>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                <img src="file:///C:/Users/prime/.gemini/antigravity/brain/db44e05c-3bdd-4636-95a6-37d12553f7a3/street_alignment_1772263798321.png"
+                    alt="Project 4">
+                <div class="gallery-overlay">
+                    <h3>Street Alignment</h3>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                <img src="file:///C:/Users/prime/.gemini/antigravity/brain/db44e05c-3bdd-4636-95a6-37d12553f7a3/olive_tree_transport_1772263816155.png"
+                    alt="Project 5">
+                <div class="gallery-overlay">
+                    <h3>Olive Tree Transport</h3>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="600">
+                <img src="file:///C:/Users/prime/.gemini/antigravity/brain/db44e05c-3bdd-4636-95a6-37d12553f7a3/private_estate_palms_1772263835927.png"
+                    alt="Project 6">
+                <div class="gallery-overlay">
+                    <h3>Private Estate</h3>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="700">
+                <img src="file:///C:/Users/prime/.gemini/antigravity/brain/db44e05c-3bdd-4636-95a6-37d12553f7a3/luxury_resort_entrance_1772264098311.png"
+                    alt="Project 7">
+                <div class="gallery-overlay">
+                    <h3>Resort Entrance</h3>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="800">
+                <img src="file:///C:/Users/prime/.gemini/antigravity/brain/db44e05c-3bdd-4636-95a6-37d12553f7a3/botanical_garden_palms_1772264114840.png"
+                    alt="Project 8">
+                <div class="gallery-overlay">
+                    <h3>Botanical Garden</h3>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="900">
+                <img src="file:///C:/Users/prime/.gemini/antigravity/brain/db44e05c-3bdd-4636-95a6-37d12553f7a3/commercial_plaza_palms_1772264131230.png"
+                    alt="Project 9">
+                <div class="gallery-overlay">
+                    <h3>Commercial Plaza</h3>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="1000">
+                <img src="file:///C:/Users/prime/.gemini/antigravity/brain/db44e05c-3bdd-4636-95a6-37d12553f7a3/crane_planting_date_palm_1772264401799.png"
+                    alt="Project 10">
+                <div class="gallery-overlay">
+                    <h3>Professional Installation</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Client Success Stories</h2>
+            <p>Trusted by UAE's finest property developers and homeowners</p>
+        </div>
+        <div class="testimonial-slider" data-aos="fade-up">
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">"UAE PALM TREES completely transformed our hotel's entrance. The maturity
+                    and
+                    quality of the Washingtonia palms they provided were outstanding. The installation was seamless."
+                </p>
+                <div class="client-info">
+                    <div class="client-name">
+                        <h4>Ahmed R.</h4>
+                        <p>Hotel Operations Manager, Abu Dhabi</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Finding premium Olive trees in the UAE can be tough, but they sourced a
+                    stunning ancient tree for our villa. Their maintenance tips keep it looking healthy!"</p>
+                <div class="client-info">
+                    <div class="client-name">
+                        <h4>Sarah Al Mansoori</h4>
+                        <p>Homeowner, Abu Dhabi</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Professional from start to finish. We needed 50 Date palms for a new
+                    community park. They delivered on time, within budget, and the trees look phenomenal."</p>
+                <div class="client-info">
+                    <div class="client-name">
+                        <h4>Tariq S.</h4>
+                        <p>Lead Developer, Sharjah</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Get In Touch</h2>
+            <p>Start your landscaping journey with us today</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info" data-aos="fade-right">
+                <div class="info-card">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>Call Us / WhatsApp</h4>
+                        <p>+971 56 488 6300</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email Us</h4>
+                        <p>rahimbaloch585@gmail.com</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>Head Office</h4>
+                        <p>Abu Dhabi, United Arab Emirates</p>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe src="https://maps.google.com/maps?q=24.540701,55.598595&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+            <form class="contact-form" data-aos="fade-left" id="whatsappForm">
+                <h3 style="margin-bottom: 30px; font-size: 1.8rem; color: var(--primary-color);" data-tr="form_title">
+                    Request a Free Quote
+                </h3>
+                <div class="form-group">
+                    <input type="text" id="wa_name" class="form-control" placeholder="Your Name" required
+                        data-tr-pl="form_name">
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="wa_phone" class="form-control" placeholder="Your Phone Number" required
+                        data-tr-pl="form_phone">
+                </div>
+                <div id="palmRowsContainer">
+                    <!-- Initial Palm Row -->
+                    <div class="palm-row"
+                        style="background: var(--bg-alt); padding: 15px; border-radius: 8px; margin-bottom: 15px; position: relative; border: 1px solid rgba(0,0,0,0.05);">
+                        <div class="form-group" style="text-align: left; margin-bottom: 15px;">
+                            <label
+                                style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 5px; display: block;"
+                                data-tr="form_palm_label">Select Palm Type</label>
+                            <select class="form-control palm-type-select" required style="appearance: none;">
+                                <option value="" disabled selected data-tr="form_palm0">Select Palm Type</option>
+                                <option value="Washingtonia" data-tr="form_palm1">Washingtonia</option>
+                                <option value="Date Palm" data-tr="form_palm2">Date Palm</option>
+                                <option value="Coconut Palm" data-tr="form_palm3">Coconut Palm</option>
+                                <option value="Foxtail Palm" data-tr="form_palm4">Foxtail Palm</option>
+                                <option value="Other" data-tr="form_palm5">Other</option>
+                            </select>
+                        </div>
+                        <div style="display: flex; gap: 15px;">
+                            <div class="form-group" style="flex: 1; margin-bottom: 0;">
+                                <input type="number" class="form-control palm-height-input" placeholder="Height (m)"
+                                    required data-tr-pl="form_height">
+                            </div>
+                            <div class="form-group" style="flex: 1; margin-bottom: 0;">
+                                <input type="number" class="form-control palm-qty-input" placeholder="Quantity" required
+                                    data-tr-pl="form_qty">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: left; margin-bottom: 25px;">
+                    <button type="button" id="addPalmBtn"
+                        style="background: transparent; color: var(--primary-color); border: 1px dashed var(--primary-color); padding: 8px 15px; border-radius: 5px; cursor: pointer; font-size: 0.9rem; font-weight: 600; display: inline-flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-plus"></i> <span data-tr="form_add_palm">Add Another Palm Type</span>
+                    </button>
+                </div>
+
+                <div class="form-group" style="text-align: left;">
+                    <label style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 5px; display: block;"
+                        data-tr="form_srv_label">Select Services</label>
+                    <select id="wa_service" class="form-control" multiple required
+                        style="height: auto; min-height: 140px;">
+                        <option value="Supply Only" data-tr="form_srv1">Supply Only</option>
+                        <option value="Supply & Planting" data-tr="form_srv2">Supply & Planting</option>
+                        <option value="Removal" data-tr="form_srv3">Removal</option>
+                        <option value="Removal & Disposal" data-tr="form_srv4">Removal & Disposal</option>
+                        <option value="Pruning" data-tr="form_srv5">Pruning</option>
+                    </select>
+                    <p style="font-size:12px; color: var(--text-muted); margin-top: 5px;" data-tr="form_multi_hint">Hold
+                        CTRL (Windows) or CMD (Mac) to select multiple options</p>
+                </div>
+
+                <button type="submit" class="btn btn-whatsapp"
+                    style="width: 100%; justify-content: center; background-color: var(--whatsapp-color); color: white; border: none; cursor: pointer;">
+                    <span data-tr="form_btn">Send via WhatsApp</span> <i class="fa-brands fa-whatsapp"
+                        style="margin-left: 10px;"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                <a href="#home" class="logo" style="margin-bottom: 20px;">
+                    <img src="logo.png" alt="UAE PALM TREES Logo"
+                        style="height: 140px; width: 140px; border-radius: 50%; object-fit: cover; background: white; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                </a>
+                <p>Bringing nature's luxury to your doorstep. Premium palm tree supply and professional landscaping
+                    services across the UAE.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/palmtreessupplier?mibextid=wwXIfr&mibextid=wwXIfr"
+                        target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/palm_and_washingtonia_supplier?igsh=MWo0dTJmcWo0YTVtYg%3D%3D&utm_source=qr"
+                        target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://youtube.com/@uaepalmtreesofficial?si=TMaJc8LGNA9fW265" target="_blank"><i
+                            class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.linkedin.com/in/premium-date-palm-trees-supplier-uae-a84376193?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+                        target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                <h3 data-tr="f_link">Quick Links</h3>
+                <p><a href="#home" data-tr="home">Home</a></p>
+                <p><a href="#about" data-tr="about">About Us</a></p>
+                <p><a href="#products" data-tr="products">Products</a></p>
+                <p><a href="#services" data-tr="services">Services</a></p>
+                <p><a href="#contact" data-tr="contact">Contact</a></p>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                <h3 data-tr="f_inv">Our Inventory</h3>
+                <p data-tr="form_opt1">Premium Date Palms</p>
+                <p data-tr="form_opt2">Washingtonia Palms</p>
+                <p data-tr="form_opt3">Historic Olive Trees</p>
+                <p data-tr="form_opt4">Exotic Wax Palms</p>
+                <p data-tr="form_opt5">Maintenance Packages</p>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                <h3 data-tr="f_hours">Working Hours</h3>
+                <p>Monday - Friday</p>
+                <p style="color: var(--accent-color); font-weight: bold; margin-bottom: 10px;">8:00 AM - 6:00 PM</p>
+                <p>Saturday</p>
+                <p style="color: var(--accent-color); font-weight: bold;">9:00 AM - 2:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 UAE PALM TREES Landscape & Gardening. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/971564886300" target="_blank" class="float-btn whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <div class="float-btn scroll-top" id="scrollTop" onclick="window.scrollTo(0,0)">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 100, duration: 800, easing: 'ease-out-cubic' });
+
+        window.addEventListener('load', function () {
+            const preloader = document.getElementById('preloader');
+            setTimeout(() => { preloader.style.opacity = '0'; setTimeout(() => { preloader.style.display = 'none'; }, 500); }, 800);
+        });
+
+        const navbar = document.getElementById('navbar');
+        const scrollTopBtn = document.getElementById('scrollTop');
+        const sections = document.querySelectorAll('section');
+        const navItems = document.querySelectorAll('.nav-links a');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) { navbar.classList.add('scrolled'); } else { navbar.classList.remove('scrolled'); }
+            if (window.scrollY > 500) { scrollTopBtn.classList.add('show'); } else { scrollTopBtn.classList.remove('show'); }
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollY >= (sectionTop - 200)) { current = section.getAttribute('id'); }
+            });
+
+            navItems.forEach(item => {
+                item.classList.remove('active');
+                if (item.getAttribute('href') && item.getAttribute('href').includes(current) && current !== '') {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = mobileToggle.querySelector('i');
+            if (navLinks.classList.contains('active')) { icon.classList.replace('fa-bars', 'fa-xmark'); } else { icon.classList.replace('fa-xmark', 'fa-bars'); }
+        });
+
+        navItems.forEach(item => {
+            item.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                const i = mobileToggle.querySelector('i');
+                if (i) i.classList.replace('fa-xmark', 'fa-bars');
+            });
+        });
+
+        // Translation Dictionary
+        const translations = {
+            en: {
+                home: "Home", about: "About", products: "Products", services: "Services", gallery: "Gallery", contact: "Contact",
+                hero_title: "Premium Palm Trees Supply & Plantation in <span>UAE</span>",
+                hero_subtitle: "Elevate your landscape with our premium selection of Date Palms, Washingtonia, Olive Trees, and Wax Palms. We deliver and plant nature's luxury across the UAE.",
+                btn_quote: "Get Free Quote", btn_whatsapp: "WhatsApp Now",
+                about_title: "Crafting Luxurious Landscapes",
+                about_p1: "UAE PALM TREES Landscape & Gardening is a premier landscaping company based in the UAE. We specialize in the supply, delivery, and professional plantation of high-quality trees and exotic plants to transform your spaces.",
+                about_p2: "With years of expertise handling large scale commercial and luxury residential projects, our team ensures your green spaces thrive in the local climate with our robust agricultural practices.",
+                stat_1: "Years Exp", stat_2: "Projects", stat_3: "Trees Planted",
+                prod_title: "Our Premium Trees", prod_sub: "Explore our highly curated selection of majestic palms and exotic trees sourced for top-tier landscapes.",
+                p1_title: "Premium Date Palms", p1_desc: "Mature, fruit-bearing varieties available in extensive heights. Perfectly suited for prestigious UAE villas and boulevards.",
+                p2_title: "Washingtonia Palms", p2_desc: "Towering and elegant. Our robusta and filifera varieties are ideal for striking vertical landscape alignments and hotel resorts.",
+                p3_title: "Ancient Olive Trees", p3_desc: "Add distinct Mediterranean luxury with our carefully transported, aged olive trees featuring rich, textured historic trunks.",
+                p4_title: "Wax Palms", p4_desc: "A rare, exotic touch to your garden. Known for their unique trunk patterns and lush canopy, bringing exclusivity to your landscape.",
+                btn_inquire: "Inquire Now",
+                serv_title: "Our Landscaping Services", serv_sub: "Comprehensive solutions for breathtaking outdoor environments",
+                s1_title: "Agriculture & Planting", s1_desc: "Professional soil preparation and planting techniques ensuring long-term health of our large specimen trees in your garden.",
+                s2_title: "Landscape Design", s2_desc: "End-to-end bespoke landscape architecture, integrating structural hardscape and thriving softscape elements flawlessly.",
+                s3_title: "Safe Tree Relocation", s3_desc: "Specialized logistical solutions utilizing advanced heavy machinery to transport and transplant massive trees safely.",
+                s4_title: "Irrigation Systems", s4_desc: "Installation of smart, water-efficient drip and sprinkler networks, keeping your greenery vibrant with minimal waste.",
+                why_title: "Why Choose UAE PALM TREES", why_sub: "The hallmark of excellence in Middle Eastern horticulture",
+                w1_title: "Premium Top-Grade Quality", w1_desc: "Disease-free, deeply rooted, and aesthetically perfect specimens selected by experts.",
+                w2_title: "Specialist Execution Team", w2_desc: "Certified agronomists, landscape architects, and experienced machine operators.",
+                w3_title: "On-Time Delivery & Care", w3_desc: "Punctual execution aligned with strict property development timelines.",
+                w4_title: "Competitive Fair Pricing", w4_desc: "Direct sourcing from prominent local and international farms with no middlemen.",
+                gal_title: "Our Masterpieces", gal_sub: "A glimpse into our transformed spaces",
+                g1: "Luxury Villa", g2: "Hotel Resort", g3: "Public Park", g4: "Street Alignment", g5: "Olive Tree Transport", g6: "Private Estate",
+                test_title: "Client Success Stories", test_sub: "Trusted by UAE's finest property developers and homeowners",
+                contact_title: "Get In Touch", contact_sub: "Start your landscaping journey with us today",
+                c1_title: "Call Us / WhatsApp", c2_title: "Email Us", c3_title: "Head Office",
+                form_title: "Request a Free Quote", form_name: "Your Name", form_email: "Your Email", form_phone: "Phone Number", form_opt0: "Select Service Required", form_opt1: "Date Palms Supply", form_opt2: "Washingtonia Palms", form_opt3: "Olive & Wax Trees", form_opt4: "Full Landscaping Service", form_opt5: "Maintenance", form_msg: "Tell us about your project requirements...", form_btn: "Send via WhatsApp",
+                form_palm_label: "Select Palm Type | اختر نوع النخيل", form_palm0: "Select Palm Type", form_palm1: "Washingtonia", form_palm2: "Date Palm", form_palm3: "Coconut Palm", form_palm4: "Foxtail Palm", form_palm5: "Other",
+                form_add_palm: "Add Another Palm Type", form_remove_palm: "Remove",
+                form_height: "Height (m)", form_qty: "Quantity",
+                form_srv_label: "Select Services | اختر الخدمات", form_srv1: "Supply Only | توريد فقط", form_srv2: "Supply & Planting | توريد وزراعة", form_srv3: "Removal | إزالة", form_srv4: "Removal & Disposal | إزالة مع نقل", form_srv5: "Pruning | تقليم",
+                form_multi_hint: "Hold CTRL (Windows) or CMD (Mac) to select multiple options",
+                f_desc: "Bringing nature's luxury to your doorstep. Premium palm tree supply and professional landscaping services across the UAE.",
+                f_link: "Quick Links", f_inv: "Our Inventory", f_hours: "Working Hours",
+                f_copy: "&copy; 2026 UAE PALM TREES Landscape & Gardening. All Rights Reserved."
+            },
+            ar: {
+                home: "الرئيسية", about: "من نحن", products: "المنتجات", services: "الخدمات", gallery: "المعرض", contact: "اتصل بنا",
+                hero_title: "توريد وزراعة أشجار النخيل الفاخرة في <span>الإمارات</span>",
+                hero_subtitle: "ارتقِ بمناظر حديقتك مع مجموعتنا الفاخرة من نخيل التمر، واشنطونيا، أشجار الزيتون، ونخيل الشمع. نقوم بالتوريد والزراعة في جميع أنحاء الإمارات.",
+                btn_quote: "احصل على تسعيرة مجانية", btn_whatsapp: "راسلنا على واتساب",
+                about_title: "تصميم المناظر الطبيعية الفاخرة",
+                about_p1: "نخيل الإمارات لتنسيق الحدائق هي شركة رائدة في مجال الاستزراع في الإمارات. نحن متخصصون في توريد وتوصيل وزراعة الأشجار والنباتات الفاخرة لتحويل مساحاتك إلى تحف فنية.",
+                about_p2: "بخبرة سنوات في التعامل مع المشاريع التجارية السكنية الفاخرة واسعة النطاق، يضمن فريقنا ازدهار مساحاتك الخضراء في المناخ المحلي بفضل ممارساتنا الزراعية القوية.",
+                stat_1: "سنوات خبرة", stat_2: "مشاريع منجزة", stat_3: "أشجار مزروعة",
+                prod_title: "أشجارنا الفاخرة", prod_sub: "اكتشف مجموعتنا المختارة بعناية من النخيل المهيب والأشجار الغريبة المخصصة للمناظر الطبيعية الفاخرة.",
+                p1_title: "نخيل التمر الفاخر", p1_desc: "أصناف ناضجة ومثمرة متوفرة بارتفاعات واسعة. مناسبة تماماً للفلل المرموقة والجادات والشوارع الرئيسية في الإمارات.",
+                p2_title: "نخيل واشنطونيا", p2_desc: "طويلة وأنيقة. مجموعة روبوستا وفيليفيرا لدينا مثالية للمحاذاة الرأسية اللافتة للنظر في المناظر الطبيعية والمنتجعات والفنادق.",
+                p3_title: "أشجار الزيتون المعمرة", p3_desc: "أضف بلمسة متوسطية فاخرة مع أشجار الزيتون المعمرة المنقولة بعناية، وتتميز بجذوع تاريخية مزخرفة غنية.",
+                p4_title: "نخيل الشمع", p4_desc: "لمسة نادرة الحدوث لحديقتك. تشتهر بأنماط جذعها الفريدة ومظلتها المورقة، مما يضفي الحيوية والتفرد على مناظرك الطبيعية.",
+                btn_inquire: "استفسر الآن",
+                serv_title: "خدمات تنسيق الحدائق لدينا", serv_sub: "حلول شاملة لبيئات خارجية خلابة",
+                s1_title: "الزراعة والتطعيم", s1_desc: "إعداد احترافي للتربة وتقنيات زراعة تضمن الصحة طويلة المدى لعينة الأشجار الكبيرة لدينا في حديقتك.",
+                s2_title: "تصميم المناظر الطبيعية", s2_desc: "بنية تحتية هندسية كاملة للمناظر الطبيعية، تدمج بين العناصر الصلبة الدائمة والنباتات الحيوية الخضراء بشكل لا تشوبه شائبة.",
+                s3_title: "نقل الأشجار بطريقة آمنة", s3_desc: "حلول لوجستية متخصصة باستخدام آلات ثقيلة متطورة لنقل وزراعة الأشجار الضخمة بأمان تام.",
+                s4_title: "أنظمة الري", s4_desc: "تركيب شبكات التنقيط والرش الذكية والموفرة للمياه، للحفاظ على حيوية ونضارة المساحات الخضراء بأقل هدر.",
+                why_title: "لماذا تختار نخيل الإمارات؟", why_sub: "السمة المميزة للتميز في البستنة في الشرق الأوسط",
+                w1_title: "جودة عالية ممتازة", w1_desc: "عينات خالية من الأمراض، وذات جذور عميقة، ومثالية من الناحية الجمالية محددة من قبل خبراء.",
+                w2_title: "فريق تنفيذ متخصص", w2_desc: "مهندسون زراعيون معتمدون، ومهندسو المناظر الطبيعية، ومشغلو آلات ذوو خبرة وكفاءة.",
+                w3_title: "التسليم والرعاية في الوقت المحدد", w3_desc: "تنفيذ دقيق وجداول زمنية صارمة تتماشى مع تطورات مشاريع العقارات التنموية.",
+                w4_title: "أسعار تنافسية عادلة", w4_desc: "مشتريات مباشرة من المزارع المحلية والدولية البارزة بدون أي وسطاء.",
+                gal_title: "روائع أعمالنا", gal_sub: "لمحة عن مساحاتنا التي نفذناها",
+                g1: "فيلا فاخرة", g2: "منتجع وفندق", g3: "حديقة عامة", g4: "محاذاة الشوارع", g5: "نقل شجرة الزيتون", g6: "عزبة خاصة",
+                test_title: "قصص نجاح العملاء", test_sub: "موثوق بها من قبل خيرة المطورين العقاريين في الإمارات وأصحاب المنازل",
+                contact_title: "تواصل معنا", contact_sub: "ابدأ رحلتك في تنسيق المناظر الطبيعية معنا اليوم",
+                c1_title: "اتصل بنا / واتساب", c2_title: "راسلنا على البريد الإلكتروني", c3_title: "المكتب الرئيسي",
+                form_title: "اطلب تسعيرة مجانية", form_name: "اسمك", form_email: "بريدك الإلكتروني", form_phone: "رقم الهاتف", form_opt0: "اختر الخدمة المطلوبة", form_opt1: "توريد نخيل التمر", form_opt2: "نخيل واشنطونيا", form_opt3: "أشجار زيتون وشمع", form_opt4: "خدمة تنسيق حدائق كاملة", form_opt5: "صيانة دورية", form_msg: "أخبرنا عن متطلبات مشروعك ...", form_btn: "أرسل عبر واتساب",
+                form_palm_label: "اختر نوع النخيل | Select Palm Type", form_palm0: "اختر نوع النخيل", form_palm1: "واشنطونيا", form_palm2: "نخلة تمر", form_palm3: "نخلة جوز الهند", form_palm4: "فوكس تيل", form_palm5: "أخرى",
+                form_add_palm: "إضافة نوع نخيل آخر", form_remove_palm: "إزالة",
+                form_height: "الطول (متراً)", form_qty: "الكمية",
+                form_srv_label: "اختر الخدمات | Select Services", form_srv1: "توريد فقط | Supply Only", form_srv2: "توريد وزراعة | Supply & Planting", form_srv3: "إزالة | Removal", form_srv4: "إزالة مع نقل | Removal & Disposal", form_srv5: "تقليم | Pruning",
+                form_multi_hint: "اضغط مع الاستمرار على CTRL (ويندوز) أو CMD (ماك) لتحديد خيارات متعددة",
+                f_desc: "نوفر لك فخامة الطبيعة حتى عتبة دارك. توريد أشجار النخيل الفاخرة وخدمات تنسيق الحدائق المهنية في جميع أنحاء الإمارات.",
+                f_link: "روابط سريعة", f_inv: "المخزون المتوفر لدينا", f_hours: "أوقات العمل",
+                f_copy: "© 2026 نخيل الإمارات لتنسيق الحدائق. جميع الحقوق محفوظة."
+            }
+        };
+
+        // Add translation keys to elements not updated yet (Simplified selection for brevity)
+        const setTransKeys = () => {
+            document.querySelector('#products .section-title h2').setAttribute('data-tr', 'prod_title');
+            document.querySelector('#products .section-title p').setAttribute('data-tr', 'prod_sub');
+
+            const pCards = document.querySelectorAll('.product-info');
+            if (pCards.length === 4) {
+                pCards[0].querySelector('h3').setAttribute('data-tr', 'p1_title');
+                pCards[0].querySelector('p').setAttribute('data-tr', 'p1_desc');
+                pCards[1].querySelector('h3').setAttribute('data-tr', 'p2_title');
+                pCards[1].querySelector('p').setAttribute('data-tr', 'p2_desc');
+                pCards[2].querySelector('h3').setAttribute('data-tr', 'p3_title');
+                pCards[2].querySelector('p').setAttribute('data-tr', 'p3_desc');
+                pCards[3].querySelector('h3').setAttribute('data-tr', 'p4_title');
+                pCards[3].querySelector('p').setAttribute('data-tr', 'p4_desc');
+                pCards.forEach(c => c.querySelector('.product-btn').setAttribute('data-tr', 'btn_inquire'));
+            }
+
+            document.querySelector('#services .section-title h2').setAttribute('data-tr', 'serv_title');
+            document.querySelector('#services .section-title p').setAttribute('data-tr', 'serv_sub');
+            const sCards = document.querySelectorAll('.service-card');
+            if (sCards.length === 4) {
+                sCards[0].querySelector('h3').setAttribute('data-tr', 's1_title'); sCards[0].querySelector('p').setAttribute('data-tr', 's1_desc');
+                sCards[1].querySelector('h3').setAttribute('data-tr', 's2_title'); sCards[1].querySelector('p').setAttribute('data-tr', 's2_desc');
+                sCards[2].querySelector('h3').setAttribute('data-tr', 's3_title'); sCards[2].querySelector('p').setAttribute('data-tr', 's3_desc');
+                sCards[3].querySelector('h3').setAttribute('data-tr', 's4_title'); sCards[3].querySelector('p').setAttribute('data-tr', 's4_desc');
+            }
+
+            document.querySelector('.why-us .section-title h2').setAttribute('data-tr', 'why_title');
+            document.querySelector('.why-us .section-title p').setAttribute('data-tr', 'why_sub');
+            const wCards = document.querySelectorAll('.feature-item');
+            if (wCards.length === 4) {
+                wCards[0].querySelector('h4').setAttribute('data-tr', 'w1_title'); wCards[0].querySelector('p').setAttribute('data-tr', 'w1_desc');
+                wCards[1].querySelector('h4').setAttribute('data-tr', 'w2_title'); wCards[1].querySelector('p').setAttribute('data-tr', 'w2_desc');
+                wCards[2].querySelector('h4').setAttribute('data-tr', 'w3_title'); wCards[2].querySelector('p').setAttribute('data-tr', 'w3_desc');
+                wCards[3].querySelector('h4').setAttribute('data-tr', 'w4_title'); wCards[3].querySelector('p').setAttribute('data-tr', 'w4_desc');
+            }
+
+            // Stats translation mapping
+            const statItems = document.querySelectorAll('.stat-item p');
+            if (statItems.length === 3) {
+                statItems[0].setAttribute('data-tr', 'stat_1');
+                statItems[1].setAttribute('data-tr', 'stat_2');
+                statItems[2].setAttribute('data-tr', 'stat_3');
+            }
+
+            document.querySelector('#gallery .section-title h2').setAttribute('data-tr', 'gal_title');
+            document.querySelector('#gallery .section-title p').setAttribute('data-tr', 'gal_sub');
+            const gCards = document.querySelectorAll('.gallery-overlay h3');
+            if (gCards.length === 6) {
+                gCards[0].setAttribute('data-tr', 'g1'); gCards[1].setAttribute('data-tr', 'g2');
+                gCards[2].setAttribute('data-tr', 'g3'); gCards[3].setAttribute('data-tr', 'g4');
+                gCards[4].setAttribute('data-tr', 'g5'); gCards[5].setAttribute('data-tr', 'g6');
+            }
+
+            document.querySelector('.testimonials .section-title h2').setAttribute('data-tr', 'test_title');
+            document.querySelector('.testimonials .section-title p').setAttribute('data-tr', 'test_sub');
+
+            document.querySelector('#contact .section-title h2').setAttribute('data-tr', 'contact_title');
+            document.querySelector('#contact .section-title p').setAttribute('data-tr', 'contact_sub');
+
+            const iCards = document.querySelectorAll('.info-card h4');
+            if (iCards.length === 3) {
+                iCards[0].setAttribute('data-tr', 'c1_title'); iCards[1].setAttribute('data-tr', 'c2_title'); iCards[2].setAttribute('data-tr', 'c3_title');
+            }
+
+            const fCols = document.querySelectorAll('.footer-col');
+            fCols[0].querySelector('p').setAttribute('data-tr', 'f_desc');
+            document.querySelector('.footer-bottom p').setAttribute('data-tr', 'f_copy');
+        };
+
+        setTransKeys();
+
+        let currentLang = 'en';
+        function toggleLanguage() {
+            currentLang = currentLang === 'en' ? 'ar' : 'en';
+
+            // Toggle RTL Class on body
+            if (currentLang === 'ar') {
+                document.body.classList.add('rtl');
+                document.getElementById('langToggle').innerText = 'English';
+            } else {
+                document.body.classList.remove('rtl');
+                document.getElementById('langToggle').innerText = 'العربية';
+            }
+
+            // Translate Text Elements
+            const trElements = document.querySelectorAll('[data-tr]');
+            trElements.forEach(el => {
+                const key = el.getAttribute('data-tr');
+                if (translations[currentLang][key]) {
+                    el.innerHTML = translations[currentLang][key]; // Using innerHTML to preserve spans inside translation text e.g <span>UAE</span>
+                }
+            });
+
+            // Translate Placeholders
+            const plElements = document.querySelectorAll('[data-tr-pl]');
+            plElements.forEach(el => {
+                const key = el.getAttribute('data-tr-pl');
+                if (translations[currentLang][key]) {
+                    el.setAttribute('placeholder', translations[currentLang][key]);
+                }
+            });
+
+            calculatePrice();
+        }
+
+        // Dynamic Palm Rows Logic
+        document.getElementById('addPalmBtn').addEventListener('click', function () {
+            const container = document.getElementById('palmRowsContainer');
+            const rowTemplates = container.getElementsByClassName('palm-row');
+
+            // Clone the first row as a template
+            if (rowTemplates.length > 0) {
+                const newRow = rowTemplates[0].cloneNode(true);
+
+                // Reset values in the cloned row
+                newRow.querySelector('.palm-type-select').value = "";
+                newRow.querySelector('.palm-height-input').value = "";
+                newRow.querySelector('.palm-qty-input').value = "";
+
+                // Add remove button if it doesn't already have one
+                if (!newRow.querySelector('.remove-palm-btn')) {
+                    const removeBtn = document.createElement('button');
+                    removeBtn.type = 'button';
+                    removeBtn.className = 'remove-palm-btn';
+                    removeBtn.style.cssText = "position: absolute; top: -10px; right: -10px; background: #e74c3c; color: white; border: none; width: 25px; height: 25px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 12px;";
+                    removeBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+
+                    // Attach event listener to newly created remove button
+                    removeBtn.addEventListener('click', function () {
+                        container.removeChild(newRow);
+                    });
+
+                    newRow.appendChild(removeBtn);
+                } else {
+                    // Re-attach event listener if it was cloned with a remove button
+                    const btn = newRow.querySelector('.remove-palm-btn');
+                    btn.addEventListener('click', function () {
+                        container.removeChild(newRow);
+                    });
+                }
+
+                container.appendChild(newRow);
+            }
+        });
+
+        document.getElementById("whatsappForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            var name = document.getElementById("wa_name").value;
+            var phone = document.getElementById("wa_phone").value;
+
+            // Gather all dynamic palm entries
+            var palmEntries = [];
+            document.querySelectorAll('.palm-row').forEach(function (row) {
+                var type = row.querySelector('.palm-type-select').value;
+                var height = row.querySelector('.palm-height-input').value;
+                var qty = row.querySelector('.palm-qty-input').value;
+
+                if (type && height && qty) {
+                    palmEntries.push("- " + type + " (Height: " + height + "m, Qty: " + qty + ")");
+                }
+            });
+
+            var palmString = palmEntries.length > 0 ? palmEntries.join("%0A") : "None specified";
+
+            // Handle multiple selections for Service
+            var serviceSelect = document.getElementById("wa_service");
+            var selectedServices = Array.from(serviceSelect.selectedOptions).map(opt => opt.value).join(", ");
+
+            var message = "Palm Tree Inquiry:%0A%0A"
+                + "Name: " + name + "%0A"
+                + "Phone: " + phone + "%0A%0A"
+                + "Requested Trees:%0A" + palmString + "%0A%0A"
+                + "Services Required: " + (selectedServices || "None selected");
+
+            var whatsappNumber = "971564886300";
+            var url = "https://wa.me/" + whatsappNumber + "?text=" + message;
+
+            window.open(url, "_blank");
+        });
+    </script>
+</body>
+
+</html>
